@@ -7,7 +7,7 @@ st.set_page_config(page_title="E-commerce Dashboard", layout="wide")
 
 @st.cache_data
 def load_data():
-    df = pd.read_csv(Path(__file__).parent / "data" / "ecommerce_sales_34500.csv", parse_dates=["order_date"])
+    df = pd.read_csv(Path(__file__).parent /  "ecommerce_sales_34500.csv", parse_dates=["order_date"])
     df["month"] = df["order_date"].dt.to_period("M").dt.to_timestamp()
     return df
 
